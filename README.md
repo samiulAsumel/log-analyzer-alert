@@ -485,3 +485,7 @@ GitHub Actions runs lint, syntax check, security scan, and the test suite on eve
 ---
 
 *Built with Bash · No external dependencies · RHEL 9 / Rocky Linux 9 / Ubuntu 22.04 / Ubuntu 24.04*
+
+## Author
+
+Designed & developed by [samiulAsumel](https://github.com/samiulAsumel) · Built with Claude Code
